@@ -1,0 +1,13 @@
+version: "3.9"
+
+services:
+  users_api:
+    build:
+      context: .
+    image: rochel05/utilisateurs_api
+    ports:
+      -
+  container_name: users_api
+  ports:
+    - 8080:8080
+
